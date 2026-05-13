@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Contact — Bayspring Real Estate Partners</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Mulish:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+
+<header class="site-header on-dark" data-screen-label="Contact — Header">
+  <div class="nav">
+    <a href="index.html" class="brand" aria-label="Bayspring home">
+      <img class="logo" src="assets/img/logo-light.png" alt="Bayspring" />
+      </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="team.html">Team</a>
+      <a class="nav-link" href="portfolio.html">Portfolio</a>
+      <a class="nav-link" href="news.html">News</a>
+      <a class="nav-link nav-cta" href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head" data-screen-label="Contact — Hero">
+  <div class="wrap">
+    <span class="eyebrow">04 — Contact</span>
+    <h1 style="margin-top:24px">Bring us a deal,<br/>or just say hello.</h1>
+    <p class="lede">
+      Acquisitions and third-party development inquiries welcome.
+    </p>
+  </div>
+</section>
+
+<section data-screen-label="Contact — Form">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <form class="form reveal" data-form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="contact" />
+        <p style="display:none">
+          <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+        </p>
+        <span class="kicker">Send a Message</span>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Full name" />
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" placeholder="Firm / Affiliation" />
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@firm.com" />
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" placeholder="(555) 000-0000" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="subject">I'm reaching out about…</label>
+          <select id="subject" name="subject">
+            <option>Acquisition opportunity</option>
+            <option>Third-party development / fee entitlement</option>
+            <option>Investment / capital partnership</option>
+            <option>Press &amp; media</option>
+            <option>General inquiry</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="A few details about the opportunity, location, asset type, size, and timing…"></textarea>
+        </div>
+
+        <button class="btn" type="submit" style="justify-self:start">Send Message <span class="arrow">→</span></button>
+      </form>
+
+      <aside class="reveal">
+        <div class="office" id="sf">
+          <div class="city">San Francisco</div>
+          <div class="addr">
+            1700 California Street, Suite 470<br/>
+            San Francisco, CA 94109
+          </div>
+          <a class="lnk" href="mailto:info@bayspringre.com">info@bayspringre.com →</a>
+        </div>
+        <div class="office" id="la">
+          <div class="city">Los Angeles</div>
+          <div class="addr">
+            2627 Manhattan Beach Blvd, Suite 200<br/>
+            Redondo Beach, CA 90278
+          </div>
+          <a class="lnk" href="mailto:info@bayspringre.com">info@bayspringre.com →</a>
+        </div>
+
+        <div class="office">
+          <div class="city" style="font-size:clamp(20px,1.6vw,26px)">Direct Lines</div>
+          <ul style="list-style:none; padding:0; margin: 14px 0 0; display:grid; gap:10px;">
+            <li style="display:flex; justify-content:space-between; border-bottom:1px solid var(--line); padding-bottom:10px">
+              <span style="font-family:var(--display); letter-spacing:.04em; text-transform:uppercase">Bryce Holman</span>
+              <a href="mailto:bryce@bayspringre.com" style="color:var(--sun); font-family:var(--display); letter-spacing:.12em; font-size:13px; text-transform:uppercase">Email →</a>
+            </li>
+            <li style="display:flex; justify-content:space-between; border-bottom:1px solid var(--line); padding-bottom:10px">
+              <span style="font-family:var(--display); letter-spacing:.04em; text-transform:uppercase">Tim Walling</span>
+              <a href="mailto:tim@bayspringre.com" style="color:var(--sun); font-family:var(--display); letter-spacing:.12em; font-size:13px; text-transform:uppercase">Email →</a>
+            </li>
+            <li style="display:flex; justify-content:space-between; padding-bottom:10px">
+              <span style="font-family:var(--display); letter-spacing:.04em; text-transform:uppercase">Andrew Parker</span>
+              <a href="mailto:andrew@bayspringre.com" style="color:var(--sun); font-family:var(--display); letter-spacing:.12em; font-size:13px; text-transform:uppercase">Email →</a>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer" data-screen-label="Contact — Footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/img/logo-light.png" alt="Bayspring" />
+      </div>
+        <p class="footer-tag">A full-service real estate investment and operating platform with offices in San Francisco and Los Angeles.</p>
+      </div>
+      <div><h4>Site</h4>
+        <a href="index.html">Home</a><a href="team.html">Team</a><a href="portfolio.html">Portfolio</a><a href="news.html">News</a><a href="contact.html">Contact</a>
+      </div>
+      <div><h4>Offices</h4><a href="contact.html#sf">San Francisco</a><a href="contact.html#la">Los Angeles</a></div>
+      <div><h4>Connect</h4>
+        <a href="https://www.linkedin.com/company/bayspring-real-estate-partners/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:info@bayspringre.com">info@bayspringre.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2024 Bayspring Real Estate Partners, LLC. All Rights Reserved.</span><span>West Coast · USA</span></div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
